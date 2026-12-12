@@ -1,0 +1,8 @@
+{"campaign": "campaign.json", "video": "proxy.mp4",
+ "clips": [
+  {"id": "09", "account": "TikTok", "start": 259.8, "end": 279.5, "hook": "Lost in the hotel backrooms", "reframe": "fit", "tighten": false},
+  {"id": "10", "account": "TikTok", "start": 482.6, "end": 536.5, "cut": [[492.0, 527.0]], "hook": "We got upgraded to the presidential suite", "reframe": "fit", "tighten": false},
+  {"id": "11", "account": "TikTok", "start": 849.0, "end": 1115.3, "cut": [[873.0, 1108.6]], "hook": "I mocked this bed, then slept on it", "reframe": "fit", "tighten": false},
+  {"id": "12", "account": "TikTok", "start": 956.5, "end": 971.0, "hook": "To the friends who watch but never share", "reframe": "fit", "tighten": false},
+  {"id": "13", "account": "TikTok", "start": 1020.9, "end": 1034.6, "hook": "Who designed this chest press?", "reframe": "fit", "tighten": false}
+ ]}

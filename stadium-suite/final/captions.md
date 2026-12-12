@@ -47,3 +47,33 @@
 - Reels: The view from the bed says it all. Full video on my channel. #football #hotel #mkdons #travel #stadium
 - Shorts title: Always Book The Pitch View Room
 - Shorts description: My verdict on staying in a football stadium hotel. Full video on my channel. #shorts
+
+## 09: Lost in the hotel backrooms
+- TikTok: Five minutes of corridors just to find the gym 😭 Full video on my channel. #hotel #backrooms #gym #hoteltour
+- Reels: Searching a stadium hotel for the gym. Full video on my channel. #hotel #backrooms #gym #hoteltour #coventry
+- Shorts title: Lost In The Hotel Backrooms
+- Shorts description: Walking the corridors of a football stadium hotel looking for the gym. Full video on my channel. #shorts
+
+## 10: We got upgraded to the presidential suite
+- TikTok: Upgraded to the presidential suite and nearly dropped the cookie 🍪 Full video on my channel. #presidentialsuite #hotel #upgrade #miltonkeynes
+- Reels: Presidential suite upgrade at a football stadium hotel. Full video on my channel. #presidentialsuite #hotel #upgrade #miltonkeynes #luxury
+- Shorts title: We Got Upgraded To The Presidential Suite 🍪
+- Shorts description: Arriving at the presidential suite in Milton Keynes. Full video on my channel. #shorts
+
+## 11: I mocked this bed, then slept on it
+- TikTok: Slandered the bed, then couldn't get out of it 🛏️ Full video on my channel. #bedtest #presidentialsuite #hotel #hotelreview
+- Reels: Bed test, then the morning after. I take it all back. Full video on my channel. #bedtest #presidentialsuite #hotel #hotelreview #mkdons
+- Shorts title: I Mocked This Bed, Then Slept On It 🛏️
+- Shorts description: Presidential suite bed test and my honest verdict the next morning. Full video on my channel. #shorts
+
+## 12: To the friends who watch but never share
+- TikTok: If you watch but don't share, I see you too 👀 Full video on my channel. #youtuber #smallcreator #growth #supportsmallcreators
+- Reels: A message to everyone who watches. Full video on my channel. #youtuber #smallcreator #growth #supportsmallcreators #thankyou
+- Shorts title: To The Friends Who Watch But Never Share 👀
+- Shorts description: A thank you to everyone who supports the channel. Full video on my channel. #shorts
+
+## 13: Who designed this chest press?
+- TikTok: Never seen a chest press like this. It's just two strings 😭 Full video on my channel. #gym #hotelgym #chestpress #gymhumor
+- Reels: The strangest chest press I've ever seen. Full video on my channel. #gym #hotelgym #chestpress #gymhumor #hotel
+- Shorts title: Who Designed This Chest Press?
+- Shorts description: Found the weirdest chest press machine in a hotel gym. Full video on my channel. #shorts

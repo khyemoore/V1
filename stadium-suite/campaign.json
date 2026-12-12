@@ -1,6 +1,38 @@
-{"id": "khyzz-stadium-hotels", "name": "I Tested LUXURY Football Stadium Hotels (own channel)",
- "own_content": true, "promotes_own_business": false,
- "platforms": {"TIKTOK": {"rate_per_1k": 0}, "INSTAGRAM": {"rate_per_1k": 0}, "YOUTUBE": {"rate_per_1k": 0}},
- "caption": {"disclosure": null, "hashtags": [], "mentions": [], "links": []},
- "length": {"min_s": 15, "max_s": 60},
- "footage": {"allowed": "supplied only", "files": ["source.mp4", "proxy.mp4"], "sources": ["https://youtu.be/tQNAaCJ0b-M"]}}
+{
+ "id": "khyzz-stadium-hotels",
+ "name": "I Tested LUXURY Football Stadium Hotels (own channel)",
+ "own_content": true,
+ "promotes_own_business": false,
+ "platforms": {
+  "TIKTOK": {
+   "rate_per_1k": 0
+  },
+  "INSTAGRAM": {
+   "rate_per_1k": 0
+  },
+  "YOUTUBE": {
+   "rate_per_1k": 0
+  }
+ },
+ "caption": {
+  "disclosure": null,
+  "hashtags": [],
+  "mentions": [],
+  "links": []
+ },
+ "length": {
+  "min_s": 15,
+  "max_s": 60
+ },
+ "footage": {
+  "allowed": "supplied only",
+  "files": [
+   "source.mp4",
+   "proxy.mp4",
+   "bed11.mp4"
+  ],
+  "sources": [
+   "https://youtu.be/tQNAaCJ0b-M"
+  ]
+ }
+}
