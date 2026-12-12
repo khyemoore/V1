@@ -1,0 +1,205 @@
+{
+ "video": "../proxy.mp4",
+ "video_sha256": "2035949626598f751304bc20f7162de23c0030b2b82c10343dee52b589cc9613",
+ "campaign": "khyzz-stadium-hotels",
+ "clips": [
+  {
+   "id": "01",
+   "account": "TikTok",
+   "file": "clip-01.mp4",
+   "sha256": "9bb6ae202dab3977cbe1d8d8e5d8b59a627e68b091a1ae7f87c1f826ff1551dc",
+   "bytes": 7913815,
+   "seconds": 18.0,
+   "window": [
+    29.0,
+    71.5
+   ],
+   "ranges": [
+    [
+     29.28,
+     34.68
+    ],
+    [
+     35.9,
+     38.42
+    ],
+    [
+     61.19,
+     71.31
+    ]
+   ],
+   "framing": "fit",
+   "hook": "Testing a football stadium hotel room",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-01-cover.jpg"
+  },
+  {
+   "id": "02",
+   "account": "TikTok",
+   "file": "clip-02.mp4",
+   "sha256": "78173eb3696d282da40acc8095209210aec4bfb2a924c1c1da2e2cf05c3c5f79",
+   "bytes": 14650999,
+   "seconds": 28.4,
+   "window": [
+    110.5,
+    140.0
+   ],
+   "ranges": [
+    [
+     110.78,
+     139.23
+    ]
+   ],
+   "framing": "fit",
+   "hook": "£16 for a hotel sandwich?",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-02-cover.jpg"
+  },
+  {
+   "id": "03",
+   "account": "TikTok",
+   "file": "clip-03.mp4",
+   "sha256": "84fbb8119cb7947cb28e21f96f03e053668cf2654e41d2ac51a4b539eaef8a18",
+   "bytes": 12393142,
+   "seconds": 26.3,
+   "window": [
+    367.0,
+    393.2
+   ],
+   "ranges": [
+    [
+     367.0,
+     393.31
+    ]
+   ],
+   "framing": "fit",
+   "hook": "Waking up inside a football stadium",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-03-cover.jpg"
+  },
+  {
+   "id": "04",
+   "account": "TikTok",
+   "file": "clip-04.mp4",
+   "sha256": "394ff719fae850e0746930446f4844ab65d37afdd93234062568160f44dbd199",
+   "bytes": 12537062,
+   "seconds": 24.7,
+   "window": [
+    590.2,
+    616.8
+   ],
+   "ranges": [
+    [
+     590.22,
+     606.24
+    ],
+    [
+     608.04,
+     616.68
+    ]
+   ],
+   "framing": "fit",
+   "hook": "The presidential suite's £5,000 lamp",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-04-cover.jpg"
+  },
+  {
+   "id": "05",
+   "account": "TikTok",
+   "file": "clip-05.mp4",
+   "sha256": "de2c2f7d81ee032dfa6f4dabba366fb9cdcf0f10ca09919d224f0079a01f4b1d",
+   "bytes": 16834456,
+   "seconds": 30.7,
+   "window": [
+    728.4,
+    758.9
+   ],
+   "ranges": [
+    [
+     728.4,
+     759.07
+    ]
+   ],
+   "framing": "fit",
+   "hook": "Who actually uses hotel shampoo?",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-05-cover.jpg"
+  },
+  {
+   "id": "06",
+   "account": "TikTok",
+   "file": "clip-06.mp4",
+   "sha256": "b5a0c33bcda4b7bdb46c8c8934c3f5436a3f1a203ed3a640710ae734b81e2deb",
+   "bytes": 10323413,
+   "seconds": 22.2,
+   "window": [
+    799.8,
+    822.0
+   ],
+   "ranges": [
+    [
+     799.8,
+     822.05
+    ]
+   ],
+   "framing": "fit",
+   "hook": "My suite overlooks the MK Dons pitch",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-06-cover.jpg"
+  },
+  {
+   "id": "08",
+   "account": "TikTok",
+   "file": "clip-08.mp4",
+   "sha256": "ead23ae2fd869cfd7fd33812b459bb0dc01a901a68dea837a509479915064c90",
+   "bytes": 10975768,
+   "seconds": 25.0,
+   "window": [
+    1127.3,
+    1152.2
+   ],
+   "ranges": [
+    [
+     1127.3,
+     1152.26
+    ]
+   ],
+   "framing": "fit",
+   "hook": "Always book the pitch view room",
+   "on_screen": {
+    "disclosure": null,
+    "disclosure_seconds": 0,
+    "watermark": null
+   },
+   "cover": "clip-08-cover.jpg"
+  }
+ ],
+ "contactSheet": "contact-sheet.jpg",
+ "warnings": [
+  "clip 05 starts mid-sentence: 'you know me, I'm doing'. Move it, or set \"snap\": false if this clause stands alone on purpose"
+ ]
+}

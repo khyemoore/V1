@@ -1,4 +1,4 @@
-# Captions — I Tested LUXURY Football Stadium Hotels (DRAFT: timings confirmed after render)
+# Captions — I Tested LUXURY Football Stadium Hotels 
 
 ## 01: Testing a football stadium hotel room
 - TikTok: The toilet was too low and the bed got the dive test 😭 Full video on my channel. #hotel #football #hoteltour #bedtest
@@ -36,11 +36,6 @@
 - Shorts title: My Presidential Suite Overlooks A Football Pitch ⚽
 - Shorts description: The view from the presidential suite at the MK Dons stadium hotel. Full video on my channel. #shorts
 
-## 07: Presidential suite bed test
-- TikTok: Every hotel gets the bed test. Presidential suite edition 🛏️ Full video on my channel. #bedtest #presidentialsuite #hotel #hotelreview
-- Reels: The presidential suite bed test. Full video on my channel. #bedtest #presidentialsuite #hotel #hotelreview #mkdons
-- Shorts title: Presidential Suite Bed Test 🛏️
-- Shorts description: Testing the bed in a football stadium hotel's presidential suite. Full video on my channel. #shorts
 
 ## 08: Always book the pitch view room
 - TikTok: If you stay at a football stadium hotel, get the pitch view room. Full video on my channel. #football #hotel #mkdons #travel
