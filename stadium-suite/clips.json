@@ -1,0 +1,10 @@
+{"campaign": "campaign.json", "source": "source.mp4",
+ "clips": [
+  {"id": "01", "account": "TikTok", "start": 118.0, "end": 150.0, "hook": "£16 for a hotel sandwich?", "reframe": "fit", "tighten": false},
+  {"id": "02", "account": "TikTok", "start": 357.0, "end": 410.0, "hook": "Waking up inside a football stadium", "reframe": "fit", "tighten": false},
+  {"id": "03", "account": "TikTok", "start": 585.0, "end": 623.0, "hook": "The presidential suite's £5,000 lamp", "reframe": "fit", "tighten": false},
+  {"id": "04", "account": "TikTok", "start": 722.0, "end": 760.0, "hook": "Who actually uses hotel shampoo?", "reframe": "fit", "tighten": false},
+  {"id": "05", "account": "TikTok", "start": 754.0, "end": 815.0, "hook": "My suite overlooks the MK Dons pitch", "reframe": "fit", "tighten": false},
+  {"id": "06", "account": "TikTok", "start": 836.0, "end": 893.0, "hook": "Presidential suite bed test", "reframe": "fit", "tighten": false},
+  {"id": "07", "account": "TikTok", "start": 1126.0, "end": 1170.0, "hook": "Always book the pitch view room", "reframe": "fit", "tighten": false}
+ ]}
