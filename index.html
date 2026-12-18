@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KHYZZM — Content Creator</title>
+<meta name="description" content="KHYZZM — entertainment, food and travel content. Available for brand partnerships and promotional work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#000; --fg:#fff; --mute:#8a8a8a; --line:#222; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body { background:var(--bg); color:var(--fg); font:16px/1.6 Inter, system-ui, sans-serif; -webkit-font-smoothing:antialiased; }
+  a { color:inherit; }
+  .wrap { max-width:1400px; margin:0 auto; padding:0 clamp(20px,4vw,56px); }
+  h1,h2,.big { font-family:Anton, Impact, sans-serif; font-weight:400; text-transform:uppercase; letter-spacing:.01em; line-height:.9; }
+
+  nav { position:fixed; inset:0 0 auto; z-index:10; mix-blend-mode:difference; }
+  nav .wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+  nav .logo { font-family:Anton, sans-serif; font-size:24px; text-decoration:none; }
+  nav ul { display:flex; gap:28px; list-style:none; font-size:13px; font-weight:500; text-transform:uppercase; letter-spacing:.08em; }
+  nav ul a { text-decoration:none; }
+  @media (max-width:700px){ nav ul li:not(:last-child){ display:none; } }
+
+  header { min-height:100svh; display:flex; flex-direction:column; justify-content:flex-end; padding-bottom:56px; position:relative; overflow:hidden; }
+  header .bg { position:absolute; inset:0; background:center/cover no-repeat; filter:grayscale(1) contrast(1.1); opacity:.35; }
+  header .wrap { position:relative; width:100%; }
+  header h1 { font-size:clamp(84px,19vw,300px); }
+  header p { max-width:560px; margin-top:24px; font-size:clamp(17px,1.6vw,21px); color:#cfcfcf; }
+  .cta { display:inline-block; margin-top:32px; padding:16px 28px; background:var(--fg); color:var(--bg); text-decoration:none; font-weight:700; text-transform:uppercase; letter-spacing:.08em; font-size:13px; }
+  .cta.ghost { background:none; color:var(--fg); border:1px solid var(--fg); margin-left:8px; }
+
+  section { padding:clamp(80px,12vw,160px) 0; border-top:1px solid var(--line); }
+  .label { font-size:12px; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--mute); margin-bottom:20px; }
+  h2 { font-size:clamp(56px,9vw,140px); margin-bottom:48px; }
+
+  .about { display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:start; }
+  .about p { font-size:clamp(19px,1.8vw,24px); margin-bottom:20px; }
+  .about .kit { font-size:14px; color:var(--mute); }
+  @media (max-width:800px){ .about { grid-template-columns:1fr; } }
+
+  .filters { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:32px; }
+  .filters button { background:none; border:1px solid #444; color:var(--fg); padding:9px 18px; font:500 13px Inter, sans-serif; text-transform:uppercase; letter-spacing:.06em; cursor:pointer; }
+  .filters button[aria-pressed="true"] { background:var(--fg); color:var(--bg); border-color:var(--fg); }
+
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr)); gap:40px 28px; }
+  .grid .card:first-child { grid-column:1/-1; }
+  .grid.vertical { grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr)); }
+  .grid.vertical .card:first-child { grid-column:auto; }
+  .card { cursor:pointer; text-decoration:none; display:block; }
+  .card .thumb { position:relative; aspect-ratio:16/9; background:#111 center/cover no-repeat; overflow:hidden; }
+  .vertical .card .thumb { aspect-ratio:9/16; }
+  .card .thumb img { width:100%; height:100%; object-fit:cover; display:block; filter:grayscale(1); transition:filter .4s, transform .6s; }
+  .card:hover .thumb img, .card:focus-visible .thumb img { filter:none; transform:scale(1.04); }
+  .card .play { position:absolute; left:20px; bottom:20px; width:56px; height:56px; border-radius:50%; background:var(--fg); display:grid; place-items:center; opacity:0; transition:opacity .3s; }
+  .card:hover .play, .card:focus-visible .play { opacity:1; }
+  .card .play::before { content:""; border-left:16px solid #000; border-top:10px solid transparent; border-bottom:10px solid transparent; margin-left:4px; }
+  .card .ph { position:absolute; inset:0; display:grid; place-items:center; color:#444; font-size:13px; text-transform:uppercase; letter-spacing:.1em; border:1px dashed #333; }
+  .card .meta { display:flex; justify-content:space-between; gap:16px; margin-top:16px; font-size:12px; color:var(--mute); text-transform:uppercase; letter-spacing:.1em; }
+  .card h3 { font-size:clamp(20px,2vw,28px); font-weight:700; line-height:1.15; margin-top:6px; }
+  .card p { color:#aaa; font-size:15px; margin-top:6px; }
+  .card:first-child h3 { font-size:clamp(26px,3vw,40px); }
+
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); border-top:1px solid var(--line); }
+  .stat { padding:40px 0; border-bottom:1px solid var(--line); }
+  .stat .big { font-size:clamp(64px,8vw,120px); }
+  .stat div:last-child { color:var(--mute); text-transform:uppercase; font-size:13px; letter-spacing:.1em; margin-top:8px; }
+
+  .services { list-style:none; counter-reset:s; }
+  .services li { counter-increment:s; display:grid; grid-template-columns:80px 1fr; gap:24px; padding:28px 0; border-bottom:1px solid var(--line); font-size:clamp(22px,2.6vw,36px); font-weight:700; }
+  .services li::before { grid-row:1/3; content:"0" counter(s); color:var(--mute); font-size:14px; padding-top:10px; }
+  .services li span { grid-column:2; display:block; font-size:16px; font-weight:400; color:#aaa; margin-top:6px; }
+
+  #contact h2 { font-size:clamp(64px,13vw,220px); }
+  .socials { display:flex; flex-wrap:wrap; gap:12px 32px; margin-top:40px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; font-size:14px; }
+  footer { padding:32px 0; color:var(--mute); font-size:13px; border-top:1px solid var(--line); }
+
+  dialog { border:0; padding:0; background:#000; width:min(1200px,94vw); margin:auto; }
+  dialog::backdrop { background:rgba(0,0,0,.92); }
+  dialog .frame { aspect-ratio:16/9; }
+  dialog.vertical { width:min(420px,94vw); }
+  dialog.vertical .frame { aspect-ratio:9/16; }
+  dialog iframe { width:100%; height:100%; border:0; display:block; }
+  dialog button { position:fixed; top:16px; right:20px; background:none; border:0; color:#fff; font-size:40px; cursor:pointer; line-height:1; }
+
+  @media (prefers-reduced-motion:reduce){ * { transition:none !important; scroll-behavior:auto !important; } }
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="#top">KHYZZM</a>
+  <ul>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#brands">Brand Work</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div></nav>
+
+<header id="top">
+  <div class="bg" id="heroBg"></div>
+  <div class="wrap">
+    <div class="label">Content Creator · UK</div>
+    <h1>KHYZZM</h1>
+    <p>Challenges, food and travel content people actually watch to the end. I make videos for my channel — and for brands that want the same attention.</p>
+    <a class="cta" href="#contact">Work with me</a><a class="cta ghost" href="#work">See the work</a>
+  </div>
+</header>
+
+<main>
+<section id="work"><div class="wrap">
+  <div class="label">01 — YouTube</div>
+  <h2>The Work</h2>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="videos"></div>
+</div></section>
+
+<section id="brands"><div class="wrap">
+  <div class="label">02 — Promotional &amp; short-form</div>
+  <h2>Brand Work</h2>
+  <div class="grid vertical" id="promo"></div>
+</div></section>
+
+<section id="numbers" hidden><div class="wrap">
+  <div class="label">03 — Reach</div>
+  <h2>The Numbers</h2>
+  <div class="stats" id="stats"></div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <div class="label">04 — About</div>
+  <h2>About</h2>
+  <div class="about">
+    <div>
+      <!-- EDIT: rewrite in your own voice. Keep it short — brands skim. -->
+      <p>I'm Khyzzm, a UK creator making entertainment, food and travel videos — from cheap-vs-expensive challenges to vlogs across Amsterdam, Tenerife and the UK.</p>
+      <p>I plan, film, edit and package everything myself: concept, script, shoot, cut, thumbnail.</p>
+    </div>
+    <div>
+      <ul class="services">
+        <li>Sponsored integrations<span>Your product inside a video my audience already wants to watch.</span></li>
+        <li>Short-form promos<span>TikTok, Reels and Shorts built for the first two seconds.</span></li>
+        <li>Content for your channels<span>Filmed, edited, ready to post — for businesses that need content, not an agency.</span></li>
+      </ul>
+      <p class="kit" style="margin-top:24px">Shot on DJI Osmo Action 5 · Edited and designed in-house.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="label">05 — Contact</div>
+  <h2>Let's work.</h2>
+  <!-- EDIT: your business email -->
+  <a class="cta" href="mailto:hello@example.com">hello@example.com</a>
+  <div class="socials" id="socials"></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">© <span id="yr"></span> KHYZZM</div></footer>
+
+<dialog id="player"><button aria-label="Close" onclick="player.close()">×</button><div class="frame"></div></dialog>
+
+<script>
+/* ============ EDIT EVERYTHING HERE ============
+   yt: the YouTube video ID (the part after "v=" or after "/shorts/").
+   Thumbnails are pulled from YouTube automatically.
+   First video in VIDEOS is the big featured one. */
+const VIDEOS = [
+  { yt:"", cat:"Challenges",        title:"Cheap vs Expensive — [city]",   desc:"One-line concept.", views:"" },
+  { yt:"", cat:"Travel",            title:"Amsterdam vlog title",          desc:"One-line concept.", views:"" },
+  { yt:"", cat:"Travel",            title:"Tenerife vlog title",           desc:"One-line concept.", views:"" },
+  { yt:"", cat:"Food",              title:"Food review title",             desc:"One-line concept.", views:"" },
+  { yt:"", cat:"Social Experiments",title:"Social experiment title",       desc:"One-line concept.", views:"" },
+];
+
+/* Promo / short-form. Use yt for Shorts, or link + thumb (an image path) for TikTok/Instagram. */
+const PROMO = [
+  { yt:"", title:"Brand / product name", desc:"What it was, what it did." },
+  { link:"", thumb:"", title:"TikTok promo",  desc:"What it was, what it did." },
+  { link:"", thumb:"", title:"Instagram Reel", desc:"What it was, what it did." },
+];
+
+/* Leave empty to hide the section. Only show numbers that help you. */
+const STATS = [
+  // { n:"120K", label:"Total views" },
+];
+
+const SOCIALS = [
+  { name:"YouTube",   url:"https://youtube.com/@" },
+  { name:"TikTok",    url:"https://tiktok.com/@" },
+  { name:"Instagram", url:"https://instagram.com/" },
+];
+/* ============================================== */
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const thumbOf = v => v.yt ? `https://i.ytimg.com/vi/${encodeURIComponent(v.yt)}/hqdefault.jpg` : v.thumb;
+
+function card(v, i) {
+  const t = thumbOf(v);
+  const inner = `
+    <div class="thumb">${t ? `<img src="${esc(t)}" alt="" loading="lazy">` : `<div class="ph">Thumbnail</div>`}<span class="play"></span></div>
+    <div class="meta"><span>${esc(v.cat || "")}</span><span>${v.views ? esc(v.views) + " views" : ""}</span></div>
+    <h3>${esc(v.title)}</h3>${v.desc ? `<p>${esc(v.desc)}</p>` : ""}`;
+  return v.link
+    ? `<a class="card" href="${esc(v.link)}" target="_blank" rel="noopener">${inner}</a>`
+    : `<div class="card" tabindex="0" role="button" data-yt="${esc(v.yt)}">${inner}</div>`;
+}
+
+function renderVideos(cat) {
+  $("#videos").innerHTML = VIDEOS.filter(v => !cat || v.cat === cat).map(card).join("");
+}
+const cats = [...new Set(VIDEOS.map(v => v.cat))];
+$("#filters").innerHTML = ["All", ...cats].map((c, i) => `<button aria-pressed="${!i}">${esc(c)}</button>`).join("");
+$("#filters").onclick = e => {
+  if (e.target.tagName !== "BUTTON") return;
+  $("#filters").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b === e.target));
+  renderVideos(e.target.textContent === "All" ? null : e.target.textContent);
+};
+renderVideos();
+$("#promo").innerHTML = PROMO.map(card).join("");
+
+if (STATS.length) {
+  $("#numbers").hidden = false;
+  $("#stats").innerHTML = STATS.map(s => `<div class="stat"><div class="big">${esc(s.n)}</div><div>${esc(s.label)}</div></div>`).join("");
+}
+$("#socials").innerHTML = SOCIALS.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)} ↗</a>`).join("");
+const hero = VIDEOS.find(v => v.yt);
+if (hero) $("#heroBg").style.backgroundImage = `url(https://i.ytimg.com/vi/${encodeURIComponent(hero.yt)}/maxresdefault.jpg)`;
+$("#yr").textContent = new Date().getFullYear();
+
+// Click a YouTube card -> play in a lightbox instead of leaving the site.
+const player = $("#player");
+function open(el) {
+  const id = el.dataset.yt;
+  if (!id) return;
+  player.classList.toggle("vertical", !!el.closest(".vertical"));
+  player.querySelector(".frame").innerHTML =
+    `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>`;
+  player.showModal();
+}
+document.addEventListener("click", e => { const c = e.target.closest(".card[data-yt]"); if (c) open(c); });
+document.addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.matches(".card[data-yt]")) { e.preventDefault(); open(e.target); } });
+player.addEventListener("close", () => player.querySelector(".frame").innerHTML = "");
+</script>
+</body>
+</html>
